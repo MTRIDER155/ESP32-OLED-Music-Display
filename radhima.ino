@@ -3,7 +3,7 @@
 // ============================================================
 // YouTube  : www.youtube.com/
 //
-// About GSNCREATIONS:
+// About mt creations:
 // We create Arduino & ESP32 based electronics projects,
 // OLED animations, mini games, IoT projects, sensors,
 // robotics, DIY circuits and creative embedded systems.
