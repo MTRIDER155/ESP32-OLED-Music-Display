@@ -1,6 +1,6 @@
 // ============================================================
 // Radhima GIF animation - ported to a 1.3" 128x64 I2C OLED
-// Original sketch by GSNCREATIONS (Adafruit_SSD1306 version).
+// Original sketch by mt creations (Adafruit_SSD1306 version).
 // This version uses U8g2 so it works on SH1106 (most 1.3") or SSD1306.
 //
 // animation.h (the original frame data, 222 frames, 128x64) is included in this folder.
